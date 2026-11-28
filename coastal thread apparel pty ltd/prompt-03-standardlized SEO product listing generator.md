@@ -19,3 +19,15 @@ Anti-Hallucination & Compliance Guardrails:
 <vendor_specs>
 [PASTE RAW SUPPLIER GARMENT LINE SHEET HERE]
 </vendor_specs>
+
+connected test data
+<vendor_specs>
+SKU: CTA-TEE-105
+Item Name: Heavyweight Cotton Crew Tee - Oatmeal
+Composition: 95% Cotton, 5% Elastane (240 GSM jersey knit)
+Fit: Relaxed boxy fit; dropped shoulder; true to size
+Garment Length (Size M): 64 cm from shoulder to hem
+Model Measurements: [Not provided yet — studio shoot pending]
+Care: Cold gentle machine wash with similar colours; line dry in shade; warm iron inside out. Do not tumble dry.
+Certifications: [None listed on spec sheet]
+</vendor_specs>
