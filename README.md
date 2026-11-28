@@ -19,7 +19,7 @@ This portfolio presents a practical, risk-governed prompt library designed for t
 |---|---|---|---|---|
 | 01 | Supplier Late-Shipment Escalation | Prevent hero-SKU stockouts & save ops admin hours | v3.0 Governed | [Open Prompt 01](<coastal thread apparel pty ltd/prompt-01-supplier-escalation.md>) |
 | 02 | Weekly Low-Stock & Reorder Brief | Prioritise replenishment & flag incomplete ERP data | v3.0 Governed | [Open Prompt 02](<coastal thread apparel pty ltd/prompt-02-weekly low stock & reorder priority brief.md>) |
-| 03 | Standardized SEO Product Listing | Speed up SKU launch with zero greenwashing risk | v3.0 Governed | [Open Prompt 03](<coastal thread apparel pty ltd/prompt-03-standardized-seo.md>) |
+| 03 | Standardized SEO Product Listing | Speed up SKU launch with zero greenwashing risk | v3.0 Governed | [Open Prompt 03](<coastal thread apparel pty ltd/prompt-03-standardlized SEO product listing generator.md>) |
 | 04 | Seasonal Promo & Multi-Channel Copy | Align Email/SMS/Social copy & exclude low-stock SKUs | v3.0 Governed | [Open Prompt 04](<coastal thread apparel pty ltd/prompt-04-seasonal-promotion.md>) |
 | 05 | Store Shift Handover & SOP Brief | Keep 8 store teams aligned & flag conflicting WHS/promo notes | v3.0 Governed | [Open Prompt 05](<coastal thread apparel pty ltd/prompt-05-store-shift-handover.md>) |
 
