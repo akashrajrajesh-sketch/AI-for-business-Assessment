@@ -23,3 +23,16 @@ require Head of Operations sign- off.
 <shipment_data>
 [ PASTE OVERDUE PO DETAILS AND PRIOR NOTES HERE]
 </shipment_data>
+
+Connected Test Data
+<shipment_data>
+PO Number: #CTA-2026-410
+Supplier: Pacific Loom Textiles
+Supplier Contact: [Not listed in ERP]
+Original Expected Delivery Date: 18 Nov 2026
+Current Date: 24 Nov 2026 (6 days overdue)
+Affected SKUs:
+- CTA-DRS-402 (Linen Blend Midi Dress - Sand): 200 units
+- CTA-KNT-220 (Ribbed Cotton Cardigan - Ivory): 100 units
+Prior Notes: Warehouse emailed 20 Nov; no dispatch date or tracking received.
+</shipment_data>
