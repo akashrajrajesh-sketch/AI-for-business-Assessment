@@ -26,3 +26,15 @@ Anti-Hallucination & Legal Compliance Guardrails:
 <customer_ticket>
 [PASTE REDACTED CUSTOMER MESSAGE — REMOVE FULL NAME, EMAIL, PHONE, ADDRESS, AND PAYMENT DETAILS]
 </customer_ticket>
+
+connected test data
+<policy_rules>
+- Change of Mind: Accepted within 30 days of delivery; item must be unused in original unopened packaging. Return shipping is $12.95 flat rate (bulky/fragile). Final sale/clearance items are ineligible for change-of-mind returns.
+- Faulty / Broken in Transit: Covered under Australian Consumer Law (ACL) regardless of sale/clearance status. Must be escalated immediately to a human specialist for replacement or refund assessment.
+</policy_rules>
+
+<customer_ticket>
+Order #WEB-45102 (purchased 2 Dec 2026 during the 20% off Dining Sale).
+Message from [CUSTOMER_REDACTED]: "Hi, my Stoneware Dinner Set - Chalk (HCH-DIN-205) arrived today and 2 of the pasta bowls are cracked right through! The cardboard dividers inside felt super thin. I bought this on sale for a dinner party this Saturday—please help urgently!"
+</customer_ticket>
+
