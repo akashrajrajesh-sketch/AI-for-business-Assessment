@@ -34,7 +34,7 @@ This portfolio presents a practical, risk-governed prompt library designed for t
 | 06 | Damaged-in-Transit & Quality Claim Log | Meet 48–72h carrier claim windows with complete evidence | v3.0 Governed | [Open Prompt 06](<Health & ceramic homewares pty Ltd /prompt-06-Damaged-in-Transit & Supplier Quality Claim Log.md>) |
 | 07 | Return & Exchange Eligibility Triage | Speed up routine swaps while enforcing ACL legal hard stops | v3.0 Governed | [Open Prompt 07](<Hearth-and-Ceramic-Homewares/prompt-07-return-exchange.md>) |
 | 08 | Escalated Complaint De-Escalation Draft | Cut senior CX drafting time with zero unauthorised promises | v3.0 Governed | [Open Prompt 08](<Health & ceramic homewares pty Ltd /prompt-08-Weekly Executive KPI Digest for Non-Technical Managers.md>) |
-| 09 | Monthly Review & Return Theme Extractor | Identify packaging/quality flaws backed by verbatim quotes | v3.0 Governed | [Open Prompt 09](<Hearth-and-Ceramic-Homewares/prompt-09-review-theme-extractor.md>) |
+| 09 | Monthly Review & Return Theme Extractor | Identify packaging/quality flaws backed by verbatim quotes | v3.0 Governed | [Open Prompt 09](<Health & ceramic homewares pty Ltd /prompt-09-Monthly Customer Review & Return-Reason Theme Extractor.md>) |
 | 10 | Weekly Executive KPI Digest | Plain-English Monday brief with upfront missing-data alerts | v3.0 Governed | [Open Prompt 10](<Hearth-and-Ceramic-Homewares/prompt-10-executive-kpi-digest.md>) |
 
 ---
