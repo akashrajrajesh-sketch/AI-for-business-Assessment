@@ -18,3 +18,16 @@ Anti-Hallucination & Advertising Compliance Guardrails:
 <promo_details>
 [PASTE APPROVED TRADING CALENDAR OFFER, DATES, ELIGIBLE SKUS, AND EXCLUSIONS HERE]
 </promo_details>
+
+connected test data
+<ops_notes>
+[Head-Office Weekly Memo - 29 Nov 2026]
+1. Summer Basics Edit starts 1 Dec 9:00 AM AEDT: 20% off full-priced Cotton Tees & Knitwear (display CTA-TEE-105 on front table). Linen Dresses excluded.
+2. Stock Freeze: Do NOT transfer CTA-DRS-402 (Linen Blend Midi Dress - Sand) between stores until PO #CTA-2026-410 arrives. Direct shoppers to online notify-me waitlist.
+3. Safety: Back-stockroom ladder rung bent; tagged out-of-service—do NOT use until replacement arrives Tuesday.
+
+[Previous Shift Handover - Evening Supervisor]
+- Click & Collect Order #CTA-8821 (2x CTA-TEE-105 Oatmeal, Size M) packed behind register 1 for morning pickup.
+- Found promo table sign box in back room saying "25% off All Tees & Dresses"—unsure if old signage.
+- Mid-December casual roster will be published Friday.
+</ops_notes>
