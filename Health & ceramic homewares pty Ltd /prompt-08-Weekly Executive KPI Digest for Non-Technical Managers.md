@@ -17,3 +17,17 @@ Anti-Hallucination & Data Governance Guardrails:
 <kpi_data>
 [PASTE WEEKLY SALES VS TARGET, CONVERSION, AOV, BREAKAGE/RETURN RATE, AND OPS NOTES HERE]
 </kpi_data>
+
+connected test data
+<complaint_summary>
+Redacted Customer (Order #WEB-45102): Purchased HCH-DIN-205 (Stoneware Dinner Set - Chalk) on 2 Dec 2026 during 20% off Dining Sale. Two pasta bowls arrived cracked due to thin inner cardboard dividers. Hosting a dinner party this Saturday (5 Dec) and needs an urgent fix.
+</complaint_summary>
+
+<verified_facts>
+- Current Date: Thursday 3 Dec 2026, 11:00 AM AEDT
+- Stock Check: Replacement bowls available at Melbourne Central Warehouse.
+- Approved Remedy: Free express courier dispatch of 2 replacement Stoneware Pasta Bowls (Chalk) leaving today before 2:00 PM AEDT (estimated metro arrival Friday 4 Dec — cannot guarantee exact hour due to courier network). Customer does not need to return broken bowls; politely request 1 photo for our packaging quality review.
+- Unapproved Options: Do NOT offer store credit or cash discount unless replacement misses Saturday.
+- Follow-Up Contact: Reply directly to this email or call CX Priority Line on [INSERT CX PHONE NUMBER].
+</verified_facts>
+
