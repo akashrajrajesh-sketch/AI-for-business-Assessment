@@ -18,3 +18,15 @@ Anti-Hallucination & Advertising Compliance Guardrails:
 <promo_details>
 [PASTE APPROVED TRADING CALENDAR OFFER, DATES, ELIGIBLE SKUS, AND EXCLUSIONS HERE]
 </promo_details>
+
+connected test data 
+<promo_details>
+Campaign Name: Summer Basics Edit
+Offer Mechanics: 20% off full-priced Cotton Tees & Knitwear (applied automatically at checkout; no promo code required)
+Dates: 1 Dec 2026 (9:00 AM AEDT) to 7 Dec 2026 (11:59 PM AEDT)
+Featured Hero SKU: CTA-TEE-105 (Heavyweight Cotton Crew Tee - Oatmeal) — Healthy stock (240 units)
+Secondary SKU: CTA-KNT-220 (Ribbed Cotton Cardigan - Ivory) — Watch stock (mention lightly, no multi-buy push)
+Excluded SKUs / Categories: All Linen Dresses (specifically CTA-DRS-402 Linen Blend Midi Dress - Sand due to critical stock), Clearance items, and Gift Cards
+Target Audience: Loyalty members and everyday casualwear shoppers
+Shipping Offer: [Not included in this promotion]
+</promo_details>
