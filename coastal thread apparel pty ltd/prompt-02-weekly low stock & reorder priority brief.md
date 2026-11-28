@@ -23,3 +23,12 @@ Anti-Hallucination & Data Integrity Guardrails:
 <inventory_data>
 [PASTE WEEKLY POS/WAREHOUSE STOCK EXPORT AND PO NOTES HERE]
 </inventory_data>
+
+connected test data 
+<inventory_data>
+Report Date: 27 Nov 2026
+1. SKU: CTA-DRS-402 | Product: Linen Blend Midi Dress - Sand | Stock on Hand: 45 | Weekly Sales: 30 | Lead Time: 4 weeks | Notes: PO #CTA-2026-410 (200 units) overdue 9 days from Pacific Loom Textiles.
+2. SKU: CTA-KNT-220 | Product: Ribbed Cotton Cardigan - Ivory | Stock on Hand: 80 | Weekly Sales: 20 | Lead Time: 3 weeks | Notes: 100 units also delayed on PO #CTA-2026-410.
+3. SKU: CTA-TEE-105 | Product: Heavyweight Cotton Crew Tee - Oatmeal | Stock on Hand: 240 | Weekly Sales: 30 | Lead Time: 3 weeks | Notes: New shipment received intact; ready for December campaign.
+4. SKU: CTA-JKT-310 | Product: Relaxed Denim Jacket - Indigo | Stock on Hand: 60 | Weekly Sales: 15 | Lead Time: [BLANK] | Notes: New supplier lead time not yet confirmed in ERP.
+</inventory_data>
